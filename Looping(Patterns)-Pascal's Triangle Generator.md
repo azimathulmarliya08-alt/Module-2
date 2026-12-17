@@ -26,8 +26,10 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ---
 
+
 ## 🧪 Program
-```rows = int(input())
+```
+rows = int(input())
 coef = 1
 
 for i in range(1, rows+1):
@@ -39,13 +41,11 @@ for i in range(1, rows+1):
         else:
             coef = coef * (i - j)//j
         print(coef, end = " ")
-    print()```
+    print()
+```
 
 ## Sample Output
+<img width="614" height="679" alt="528257025-23e3e3a8-f476-475c-b41a-f8a1eac7cea0" src="https://github.com/user-attachments/assets/4c0f2d8f-5644-4b1e-81eb-f8483a5d024e" />
 
-<img width="614" height="679" alt="743209956-4c0f2d8f-5644-4b1e-81eb-f8483a5d024e" src="https://github.com/user-attachments/assets/bda9f3fc-a746-4add-9f87-2b5e6dc04100" />
 
 ## Result
-
-The program executed successfully.
-
